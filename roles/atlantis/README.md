@@ -630,7 +630,7 @@ Helm chart version to install
 #### Default value
 
 ```YAML
-atlantis_helm_version: 7.8.0
+atlantis_helm_version: 7.9.0
 ```
 
 ### atlantis_hide_prev_plan_comments
