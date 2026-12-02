@@ -1,6 +1,6 @@
 # Changelog
 
-## [13.6.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.6.1) (2026-12-01)
+## [13.6.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.6.1) (2026-12-02)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.6.0...13.6.1)
 
