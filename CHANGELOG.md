@@ -4,6 +4,14 @@
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.6.0...13.6.1)
 
+## ⛵ Helm Charts
+
+- fix\(helm\): update chart argo-cd \(10.20.0 → 10.20.2\) [\#420](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/420) ([plopoyop](https://github.com/plopoyop))
+
+## ⚙️ Dependencies
+
+- feat\(container\): update image ghcr.io/warp-tech/helm-charts/warpgate \(0.2.2 → 0.3.0\) [\#421](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/421) ([plopoyop](https://github.com/plopoyop))
+
 **Merged pull requests:**
 
 - fix\(deps\): update git \(2.56.0 → 2.56.1\) [\#419](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/419) ([plopoyop](https://github.com/plopoyop))
