@@ -12,6 +12,7 @@
 ## ⚙️ Dependencies
 
 - fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.7 → 1.12.8\) [\#424](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/424) ([plopoyop](https://github.com/plopoyop))
+- fix\(ci\): update renovatebot/github-action action \(v48.0.0 → v48.0.1\) [\#423](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/423) ([plopoyop](https://github.com/plopoyop))
 - feat\(container\): update image ghcr.io/warp-tech/helm-charts/warpgate \(0.2.2 → 0.3.0\) [\#421](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/421) ([plopoyop](https://github.com/plopoyop))
 
 **Merged pull requests:**
