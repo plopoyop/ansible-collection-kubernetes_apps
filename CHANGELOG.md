@@ -1,15 +1,17 @@
 # Changelog
 
-## [13.6.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.6.1) (2026-12-02)
+## [13.7.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.7.0) (2026-12-03)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.6.0...13.6.1)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.6.0...13.7.0)
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart atlantis \(7.8.0 → 7.9.0\) [\#422](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/422) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart argo-cd \(10.20.0 → 10.20.2\) [\#420](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/420) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
+- fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.7 → 1.12.8\) [\#424](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/424) ([plopoyop](https://github.com/plopoyop))
 - feat\(container\): update image ghcr.io/warp-tech/helm-charts/warpgate \(0.2.2 → 0.3.0\) [\#421](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/421) ([plopoyop](https://github.com/plopoyop))
 
 **Merged pull requests:**
