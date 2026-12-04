@@ -7,6 +7,7 @@
 ## ⛵ Helm Charts
 
 - fix\(helm\): update chart gitlab-runner \(0.95.1 → 0.95.2\) [\#426](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/426) ([plopoyop](https://github.com/plopoyop))
+- fix\(helm\): update chart argo-cd \(10.20.2 → 10.20.4\) [\#425](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/425) ([plopoyop](https://github.com/plopoyop))
 
 ## [13.7.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.7.0) (2026-12-03)
 
