@@ -1,5 +1,13 @@
 # Changelog
 
+## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-09)
+
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.0...13.8.1)
+
+## ⛵ Helm Charts
+
+- fix\(helm\): update chart argo-cd \(10.20.4 → 10.20.6\) [\#428](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/428) ([plopoyop](https://github.com/plopoyop))
+
 ## [13.8.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.0) (2026-12-08)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.7.0...13.8.0)
