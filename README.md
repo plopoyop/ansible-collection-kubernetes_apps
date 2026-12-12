@@ -53,7 +53,7 @@ You can call the roles from this collection in your Ansible playbooks as follows
 
 | Role Name       | Helm Chart Version | Role Tag         | README Link                                 |
 | ---------       | ------------------ | ---------------- | ------------------------------------        |
-| Argo CD | v10.20.6            | `argocd`         | [View README](roles/argocd/README.md)       |
+| Argo CD | v10.20.9            | `argocd`         | [View README](roles/argocd/README.md)       |
 | Atlantis | v7.9.0            | `atlantis`       | [View README](roles/atlantis/README.md)       |
 | ClamAV         | v3.7.3            | `clamav`         | [View README](roles/clamav/README.md)       |
 | Gatus         | v1.5.0            | `gatus`          | [View README](roles/gatus/README.md)       |
