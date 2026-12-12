@@ -1,6 +1,6 @@
 # Changelog
 
-## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-11)
+## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-12)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.0...13.8.1)
 
@@ -11,6 +11,10 @@
 ## ⚙️ Dependencies
 
 - fix\(ci\): update renovatebot/github-action action \(v48.0.1 → v48.0.2\) [\#430](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/430) ([plopoyop](https://github.com/plopoyop))
+
+**Merged pull requests:**
+
+- feat\(deps\)!: Update devbox packages \(major\) [\#432](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/432) ([plopoyop](https://github.com/plopoyop))
 
 ## [13.8.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.0) (2026-12-08)
 
