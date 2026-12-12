@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- fix\(helm\): update chart argo-cd \(10.20.6 → 10.20.9\) [\#433](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/433) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart argo-cd \(10.20.4 → 10.20.6\) [\#428](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/428) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
