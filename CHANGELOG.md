@@ -1,6 +1,6 @@
 # Changelog
 
-## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-12)
+## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.0...13.8.1)
 
@@ -16,6 +16,7 @@
 
 **Merged pull requests:**
 
+- feat\(deps\): update python314packages.ansible \(15.0.0 → 15.1.0\) [\#434](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/434) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\)!: Update devbox packages \(major\) [\#432](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/432) ([plopoyop](https://github.com/plopoyop))
 - feat\(deps\): update devbox packages [\#429](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/429) ([plopoyop](https://github.com/plopoyop))
 
