@@ -8,6 +8,10 @@
 
 - fix\(helm\): update chart argo-cd \(10.20.9 → 10.20.12\) [\#436](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/436) ([plopoyop](https://github.com/plopoyop))
 
+## ⚙️ Dependencies
+
+- fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.8 → 1.12.9\) [\#435](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/435) ([plopoyop](https://github.com/plopoyop))
+
 ## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.0...13.8.1)
