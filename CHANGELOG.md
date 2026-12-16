@@ -12,6 +12,10 @@
 
 - fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.8 → 1.12.9\) [\#435](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/435) ([plopoyop](https://github.com/plopoyop))
 
+**Merged pull requests:**
+
+- fix\(deps\): update devbox packages [\#437](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/437) ([plopoyop](https://github.com/plopoyop))
+
 ## [13.8.1](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.1) (2026-12-13)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.0...13.8.1)
