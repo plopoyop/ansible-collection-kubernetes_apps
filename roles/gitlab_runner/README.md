@@ -438,7 +438,7 @@ Helm chart version to install
 #### Default value
 
 ```YAML
-gitlab_runner_helm_chart_version: 0.95.2
+gitlab_runner_helm_chart_version: 0.96.0
 ```
 
 ### gitlab_runner_host_aliases
