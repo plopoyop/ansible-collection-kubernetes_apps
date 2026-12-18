@@ -1,8 +1,12 @@
 # Changelog
 
-## [13.8.3](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.3) (2026-12-18)
+## [13.9.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.9.0) (2026-12-18)
 
-[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.2...13.8.3)
+[Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.2...13.9.0)
+
+## ⛵ Helm Charts
+
+- feat\(helm\): update chart gitlab-runner \(0.95.2 → 0.96.0\) [\#440](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/440) ([plopoyop](https://github.com/plopoyop))
 
 ## ⚙️ Dependencies
 
