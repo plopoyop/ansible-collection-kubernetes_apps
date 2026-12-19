@@ -1,6 +1,6 @@
 # Changelog
 
-## [13.9.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.9.0) (2026-12-18)
+## [13.9.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.9.0) (2026-12-19)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.2...13.9.0)
 
@@ -10,6 +10,7 @@
 
 ## ⚙️ Dependencies
 
+- fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.9 → 1.12.10\) [\#441](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/441) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#439](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/439) ([plopoyop](https://github.com/plopoyop))
 
 ## [13.8.2](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.8.2) (2026-12-16)
