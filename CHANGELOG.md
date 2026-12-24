@@ -12,6 +12,7 @@
 
 ## ⚙️ Dependencies
 
+- fix\(ci\): update renovatebot/github-action action \(v48.0.3 → v48.0.4\) [\#443](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/443) ([plopoyop](https://github.com/plopoyop))
 - fix\(container\): update image ghcr.io/akuity/kargo-charts/kargo \(1.12.9 → 1.12.10\) [\#441](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/441) ([plopoyop](https://github.com/plopoyop))
 - fix\(ci\): update renovatebot/github-action action \(v48.0.2 → v48.0.3\) [\#439](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/439) ([plopoyop](https://github.com/plopoyop))
 
