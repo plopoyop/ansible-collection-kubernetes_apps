@@ -6,6 +6,7 @@
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart argo-cd \(10.20.15 → 10.21.2\) [\#449](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/449) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart atlantis \(7.9.0 → 7.12.0\) [\#448](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/448) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart argo-cd \(10.20.14 → 10.20.15\) [\#447](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/447) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart argo-cd \(10.20.13 → 10.20.14\) [\#445](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/445) ([plopoyop](https://github.com/plopoyop))
