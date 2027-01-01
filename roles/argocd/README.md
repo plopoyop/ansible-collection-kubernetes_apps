@@ -179,7 +179,7 @@ Helm chart version to install
 #### Default value
 
 ```YAML
-argocd_helm_chart_version: 10.20.14
+argocd_helm_chart_version: 10.20.15
 ```
 
 ### argocd_namespace
