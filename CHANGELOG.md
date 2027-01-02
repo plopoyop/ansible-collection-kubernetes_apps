@@ -1,11 +1,12 @@
 # Changelog
 
-## [13.9.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.9.0) (2027-01-01)
+## [13.9.0](https://github.com/plopoyop/ansible-collection-kubernetes_apps/tree/13.9.0) (2027-01-02)
 
 [Full Changelog](https://github.com/plopoyop/ansible-collection-kubernetes_apps/compare/13.8.2...13.9.0)
 
 ## ⛵ Helm Charts
 
+- feat\(helm\): update chart atlantis \(7.12.0 → 7.13.1\) [\#450](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/450) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart argo-cd \(10.20.15 → 10.21.2\) [\#449](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/449) ([plopoyop](https://github.com/plopoyop))
 - feat\(helm\): update chart atlantis \(7.9.0 → 7.12.0\) [\#448](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/448) ([plopoyop](https://github.com/plopoyop))
 - fix\(helm\): update chart argo-cd \(10.20.14 → 10.20.15\) [\#447](https://github.com/plopoyop/ansible-collection-kubernetes_apps/pull/447) ([plopoyop](https://github.com/plopoyop))
